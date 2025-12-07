@@ -1,0 +1,156 @@
+{
+  "home": {
+    "title": "Bienvenue à vous",
+    "hero": {
+      "mainTitle": "Viens on va explorer un peu",
+      "description": "Être développeur, c'est bien plus que juste écrire du code. C'est résoudre des problèmes, créer des solutions, et donner vie à des idées.",
+      "subDescription": "C'est un voyage constant entre logique et créativité, entre précision technique et vision humaine."
+    },
+    "button": "Commencer l'exploration"
+  },
+
+  "navigation": {
+    "home": "Accueil",
+    "content": "Contenu",
+    "contact": "Contact",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "all": "Toutes les technologies"
+  },
+
+  "common": {
+    "welcome": "Bienvenue",
+    "definition": "Définition officielle",
+    "description": "Description",
+    "strengths": "Points forts",
+    "weaknesses": "Points faibles",
+    "users": "Utilisateurs",
+    "whyChoose": "Pourquoi choisir ?",
+    "getStarted": "Commencer",
+    "officialWebsite": "Site officiel",
+    "millionUsers": "millions d'utilisateurs",
+    "global": "Mondial"
+  },
+
+  "technologies": {
+    "frontend": {
+      "title": "Technologies Frontend",
+      "subtitle": "Frameworks et bibliothèques pour l'interface utilisateur",
+
+      "vuejs": {
+        "name": "Vue.js",
+        "definition": "Framework JavaScript progressif",
+        "description": "Vue.js est un framework JavaScript open-source pour construire des interfaces utilisateur et des applications web monopages. Il est conçu pour être adopté progressivement.",
+        "strengths": ["Léger et performant", "Courbe d'apprentissage douce", "Documentation excellente", "Flexible et modulaire"],
+        "weaknesses": ["Écosystème plus petit que React", "Moins d'emplois que React/Angular", "Dépendance à la communauté"],
+        "users": 3.5,
+        "whyChoose": "Parfait pour les débutants et les projets nécessitant une adoption progressive"
+      },
+
+      "reactjs": {
+        "name": "React.js",
+        "definition": "Bibliothèque JavaScript pour construire des interfaces utilisateur",
+        "description": "Développé par Facebook, React est une bibliothèque JavaScript déclarative, efficace et flexible pour construire des interfaces utilisateur. Il permet de créer des composants réutilisables.",
+        "strengths": ["Grande communauté", "Écosystème immense", "Performant avec Virtual DOM", "Très demandé sur le marché"],
+        "weaknesses": ["Courbe d'apprentissage initiale", "Beaucoup de choix (fatigue des outils)", "Nécessite des bibliothèques supplémentaires"],
+        "users": 16.8,
+        "whyChoose": "Standard industriel avec le plus d'opportunités professionnelles"
+      },
+
+      "angular": {
+        "name": "Angular",
+        "definition": "Platform de développement d'applications web",
+        "description": "Angular est un framework TypeScript open-source dirigé par Google pour construire des applications web côté client. C'est une plateforme complète avec tout inclus.",
+        "strengths": ["Solution tout-en-un", "Architecture robuste", "TypeScript par défaut", "Idéal pour les grandes applications"],
+        "weaknesses": ["Courbe d'apprentissage raide", "Lourd et verbeux", "Moins flexible que React/Vue"],
+        "users": 8.2,
+        "whyChoose": "Excellent pour les grandes entreprises et applications complexes"
+      },
+
+      "nextjs": {
+        "name": "Next.js",
+        "definition": "Framework React avec rendu côté serveur",
+        "description": "Next.js est un framework React open-source qui permet des fonctionnalités comme le rendu côté serveur et la génération de sites statiques pour les applications web.",
+        "strengths": ["SSR/SSG intégré", "Optimisation automatique", "Expérience développeur excellente", "Hébergement facile sur Vercel"],
+        "weaknesses": ["Plus complexe que React pur", "Opinionné sur certains aspects", "Courbe d'apprentissage supplémentaire"],
+        "users": 5.3,
+        "whyChoose": "Pour des applications React performantes avec SEO optimal"
+      },
+
+      "nuxtjs": {
+        "name": "Nuxt.js",
+        "definition": "Framework Vue.js pour applications universelles",
+        "description": "Nuxt.js est un framework Vue.js open-source qui simplifie le développement d'applications universelles ou monopages. Il fournit une structure de projet conventionnelle.",
+        "strengths": ["Convention sur configuration", "SSR/SSG facile", "Écosystème Vue amélioré", "Bonnes pratiques intégrées"],
+        "weaknesses": ["Moins populaire que Next.js", "Dépend de l'évolution de Vue", "Moins de ressources d'apprentissage"],
+        "users": 1.2,
+        "whyChoose": "Meilleur choix pour des applications Vue.js avec rendu serveur"
+      }
+    },
+
+    "backend": {
+      "title": "Technologies Backend",
+      "subtitle": "Frameworks et outils pour le côté serveur",
+
+      "expressjs": {
+        "name": "Express.js",
+        "definition": "Framework web minimaliste pour Node.js",
+        "description": "Express est un framework web minimaliste et flexible pour Node.js qui fournit un ensemble de fonctionnalités robustes pour les applications web et mobiles.",
+        "strengths": ["Minimaliste et léger", "Grande communauté", "Middleware flexible", "Apprentissage rapide"],
+        "weaknesses": ["Pas d'architecture imposée", "Peut devenir désorganisé", "Moins de fonctionnalités intégrées"],
+        "users": 22.4,
+        "whyChoose": "Parfait pour les APIs REST simples et les prototypes rapides"
+      },
+
+      "nestjs": {
+        "name": "NestJS",
+        "definition": "Framework Node.js progressif",
+        "description": "NestJS est un framework Node.js progressif pour construire des applications serveur efficaces et évolutives. Il utilise TypeScript par défaut et s'inspire d'Angular.",
+        "strengths": ["Architecture solide", "TypeScript first", "Injection de dépendances", "Évolutif et testable"],
+        "weaknesses": ["Courbe d'apprentissage", "Plus verbeux qu'Express", "Communauté plus petite"],
+        "users": 4.1,
+        "whyChoose": "Pour des applications Node.js structurées et évolutives"
+      },
+
+      "laravel": {
+        "name": "Laravel",
+        "definition": "Framework PHP élégant",
+        "description": "Laravel est un framework PHP open-source avec une syntaxe élégante et expressive. Il vise à simplifier le développement en facilitant les tâches communes.",
+        "strengths": ["Élégant et expressif", "Écosystème complet (Eloquent, Blade)", "Documentation excellente", "Outils puissants (Artisan)"],
+        "weaknesses": ["Performances moins bonnes que d'autres", "Courbe d'apprentissage", "Principalement pour PHP"],
+        "users": 12.7,
+        "whyChoose": "Framework PHP moderne avec une excellente expérience développeur"
+      },
+
+      "django": {
+        "name": "Django",
+        "definition": "Framework web Python de haut niveau",
+        "description": "Django est un framework web Python qui encourage le développement rapide et le design pragmatique. Il suit le principe 'batteries incluses'.",
+        "strengths": ["Tout inclus", "Admin panel automatique", "Sécurité robuste", "Communauté active"],
+        "weaknesses": ["Monolithique", "Moins flexible", "Courbe d'apprentissage", "Performances avec forte charge"],
+        "users": 6.8,
+        "whyChoose": "Pour des applications Python complètes avec administration intégrée"
+      },
+
+      "springboot": {
+        "name": "Spring Boot",
+        "definition": "Framework Java pour microservices",
+        "description": "Spring Boot permet de créer des applications Java autonomes prêtes pour la production avec un minimum de configuration. Il fait partie de l'écosystème Spring.",
+        "strengths": ["Écosystème Spring mature", "Convention sur configuration", "Idéal pour microservices", "Entreprise ready"],
+        "weaknesses": ["Verbose (Java)", "Lourd en mémoire", "Courbe d'apprentissage raide"],
+        "users": 8.9,
+        "whyChoose": "Standard pour les applications Java d'entreprise"
+      },
+
+      "flask": {
+        "name": "Flask",
+        "definition": "Microframework Python",
+        "description": "Flask est un microframework Python léger pour construire des applications web. Il est simple et extensible, ne faisant pas de suppositions sur ce dont vous avez besoin.",
+        "strengths": ["Minimaliste et léger", "Flexible et extensible", "Apprentissage facile", "Idéal pour petites applications"],
+        "weaknesses": ["Pas de structure imposée", "Moins de fonctionnalités intégrées", "Peut devenir chaotique"],
+        "users": 5.5,
+        "whyChoose": "Parfait pour les petites APIs et prototypes Python"
+      }
+    }
+  }
+}

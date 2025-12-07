@@ -1,7 +1,7 @@
-"use client"
+"use client";
 
-import useLocale from "../hooks/useLocale";
-import { languages } from "../i18n/confg";
+import useLocale from "../../hooks/useLocale";
+import { languages } from "../../i18n/confg";
 
 export default function LanguageSwitcher() {
     const { locale, changeLocale } = useLocale();
@@ -10,7 +10,7 @@ export default function LanguageSwitcher() {
         <select
             value={locale}
             onChange={(e) => changeLocale(e.target.value as "fr" | "en")}
-            className="border px-2 py-1 rounded"
+            className="select  select-sm"
         >
             {languages.map((lang) => (
                 <option key={lang} value={lang}>

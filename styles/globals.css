@@ -1,9 +1,4 @@
 @import "tailwindcss";
-
-:root {
-  --background: #f5f5f5;
-}
-
-body {
-  background: var(--background);
+@plugin "daisyui" {
+    themes: light, dark;
 }

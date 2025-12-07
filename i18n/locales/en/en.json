@@ -1,0 +1,157 @@
+{
+  "home": {
+    "title": "Welcome",
+    "hero": {
+      "mainTitle": "Come on, let's explore a little",
+      "description": "Being a developer is much more than just writing code. It's about solving problems, creating solutions, and bringing ideas to life.",
+      "subDescription": "It's a constant journey between logic and creativity, between technical precision and human vision."
+    },
+    "button": "Start exploring"
+  },
+
+  "navigation": {
+    "home": "Home",
+    "search": "Search",
+    "content": "Content",
+    "contact": "Contact",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "all": "All technologies"
+  },
+
+  "common": {
+    "welcome": "Welcome",
+    "definition": "Official definition",
+    "description": "Description",
+    "strengths": "Strengths",
+    "weaknesses": "Weaknesses",
+    "users": "Users",
+    "whyChoose": "Why choose it?",
+    "getStarted": "Get started",
+    "officialWebsite": "Official website",
+    "millionUsers": "million users",
+    "global": "Global"
+  },
+
+  "technologies": {
+    "frontend": {
+      "title": "Frontend Technologies",
+      "subtitle": "Frameworks and libraries for user interface",
+
+      "vuejs": {
+        "name": "Vue.js",
+        "definition": "Progressive JavaScript Framework",
+        "description": "Vue.js is an open-source JavaScript framework for building user interfaces and single-page applications. It's designed to be incrementally adoptable.",
+        "strengths": ["Lightweight and performant", "Gentle learning curve", "Excellent documentation", "Flexible and modular"],
+        "weaknesses": ["Smaller ecosystem than React", "Fewer job opportunities than React/Angular", "Community dependent"],
+        "users": 3.5,
+        "whyChoose": "Perfect for beginners and projects requiring progressive adoption"
+      },
+
+      "reactjs": {
+        "name": "React.js",
+        "definition": "JavaScript library for building user interfaces",
+        "description": "Developed by Facebook, React is a declarative, efficient, and flexible JavaScript library for building user interfaces. It lets you compose reusable UI components.",
+        "strengths": ["Large community", "Huge ecosystem", "Performant with Virtual DOM", "High market demand"],
+        "weaknesses": ["Initial learning curve", "Too many choices (tool fatigue)", "Requires additional libraries"],
+        "users": 16.8,
+        "whyChoose": "Industry standard with the most professional opportunities"
+      },
+
+      "angular": {
+        "name": "Angular",
+        "definition": "Web application development platform",
+        "description": "Angular is an open-source TypeScript-based web application framework led by Google. It's a complete platform with everything included.",
+        "strengths": ["All-in-one solution", "Robust architecture", "TypeScript by default", "Ideal for large applications"],
+        "weaknesses": ["Steep learning curve", "Heavy and verbose", "Less flexible than React/Vue"],
+        "users": 8.2,
+        "whyChoose": "Excellent for large enterprises and complex applications"
+      },
+
+      "nextjs": {
+        "name": "Next.js",
+        "definition": "React framework with server-side rendering",
+        "description": "Next.js is an open-source React framework that enables features like server-side rendering and static site generation for web applications.",
+        "strengths": ["Built-in SSR/SSG", "Automatic optimization", "Excellent developer experience", "Easy hosting on Vercel"],
+        "weaknesses": ["More complex than plain React", "Opinionated in some aspects", "Additional learning curve"],
+        "users": 5.3,
+        "whyChoose": "For performant React applications with optimal SEO"
+      },
+
+      "nuxtjs": {
+        "name": "Nuxt.js",
+        "definition": "Vue.js framework for universal applications",
+        "description": "Nuxt.js is an open-source Vue.js framework that makes web development simple and powerful. It provides a conventional project structure.",
+        "strengths": ["Convention over configuration", "Easy SSR/SSG", "Enhanced Vue ecosystem", "Built-in best practices"],
+        "weaknesses": ["Less popular than Next.js", "Depends on Vue's evolution", "Fewer learning resources"],
+        "users": 1.2,
+        "whyChoose": "Best choice for Vue.js applications with server-side rendering"
+      }
+    },
+
+    "backend": {
+      "title": "Backend Technologies",
+      "subtitle": "Frameworks and tools for the server side",
+
+      "expressjs": {
+        "name": "Express.js",
+        "definition": "Minimalist web framework for Node.js",
+        "description": "Express is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.",
+        "strengths": ["Minimalist and lightweight", "Large community", "Flexible middleware", "Quick to learn"],
+        "weaknesses": ["No enforced architecture", "Can become disorganized", "Fewer built-in features"],
+        "users": 22.4,
+        "whyChoose": "Perfect for simple REST APIs and quick prototypes"
+      },
+
+      "nestjs": {
+        "name": "NestJS",
+        "definition": "Progressive Node.js framework",
+        "description": "NestJS is a progressive Node.js framework for building efficient, scalable server-side applications. It uses TypeScript by default and is inspired by Angular.",
+        "strengths": ["Solid architecture", "TypeScript first", "Dependency injection", "Scalable and testable"],
+        "weaknesses": ["Learning curve", "More verbose than Express", "Smaller community"],
+        "users": 4.1,
+        "whyChoose": "For structured and scalable Node.js applications"
+      },
+
+      "laravel": {
+        "name": "Laravel",
+        "definition": "Elegant PHP framework",
+        "description": "Laravel is an open-source PHP framework with elegant syntax. It aims to make development enjoyable by simplifying common tasks.",
+        "strengths": ["Elegant and expressive", "Complete ecosystem (Eloquent, Blade)", "Excellent documentation", "Powerful tools (Artisan)"],
+        "weaknesses": ["Lower performance than others", "Learning curve", "Primarily for PHP"],
+        "users": 12.7,
+        "whyChoose": "Modern PHP framework with excellent developer experience"
+      },
+
+      "django": {
+        "name": "Django",
+        "definition": "High-level Python web framework",
+        "description": "Django is a Python-based web framework that encourages rapid development and clean, pragmatic design. It follows the 'batteries included' philosophy.",
+        "strengths": ["Everything included", "Automatic admin panel", "Robust security", "Active community"],
+        "weaknesses": ["Monolithic", "Less flexible", "Learning curve", "Performance under heavy load"],
+        "users": 6.8,
+        "whyChoose": "For complete Python applications with built-in administration"
+      },
+
+      "springboot": {
+        "name": "Spring Boot",
+        "definition": "Java framework for microservices",
+        "description": "Spring Boot makes it easy to create stand-alone, production-grade Spring-based applications with minimal configuration. It's part of the Spring ecosystem.",
+        "strengths": ["Mature Spring ecosystem", "Convention over configuration", "Ideal for microservices", "Enterprise ready"],
+        "weaknesses": ["Verbose (Java)", "Memory heavy", "Steep learning curve"],
+        "users": 8.9,
+        "whyChoose": "Enterprise standard for Java applications"
+      },
+
+      "flask": {
+        "name": "Flask",
+        "definition": "Python microframework",
+        "description": "Flask is a lightweight Python web framework for building web applications. It's simple and extensible, making no assumptions about what you need.",
+        "strengths": ["Minimalist and lightweight", "Flexible and extensible", "Easy to learn", "Ideal for small applications"],
+        "weaknesses": ["No enforced structure", "Fewer built-in features", "Can become chaotic"],
+        "users": 5.5,
+        "whyChoose": "Perfect for small APIs and Python prototypes"
+      }
+    }
+  }
+}

@@ -1,15 +1,22 @@
-"use client"
+"use client";
 
 import { translations } from "../i18n";
 import useLocale from "./useLocale";
 
 export default function useTranslation() {
-    const { locale } = useLocale();
+  const { locale } = useLocale();
 
-    //! est une fonction qu’on appelle en i18n (internationalisation) une fonction de traduction
-    const t = (key: keyof (typeof translations)[typeof locale]): string => {
-        return translations[locale][key] || key;
-    };
+  const t = (key: string): string => {
+    const parts = key.split(".");
+    let value: any = translations[locale];
 
-    return { t };
+    for (const part of parts) {
+      value = value?.[part];
+      if (value === undefined) return key; // fallback si clé introuvable
+    }
+
+    return value;
+  };
+
+  return { t };
 }
